@@ -2806,7 +2806,7 @@ hash = "d1c89a350dbd7eaf972a21aaa6464cd9c60c8d65800d43c3911027ab49fd2f04"
 
 [[files]]
 file = "client-overrides/config/cookingforblockheads-common.toml"
-hash = "03ad70acabf19040c81f7bcbf6edd86dfcff5a4a07bcfd788816c3f1d5a88efd"
+hash = "de7baf14bc3ca31238a18305b8f338655cb3489534baf67224b8951b73d2c2a3"
 
 [[files]]
 file = "client-overrides/config/copycats-client.toml"
@@ -25178,7 +25178,7 @@ hash = "d1c89a350dbd7eaf972a21aaa6464cd9c60c8d65800d43c3911027ab49fd2f04"
 
 [[files]]
 file = "server-overrides/config/cookingforblockheads-common.toml"
-hash = "03ad70acabf19040c81f7bcbf6edd86dfcff5a4a07bcfd788816c3f1d5a88efd"
+hash = "de7baf14bc3ca31238a18305b8f338655cb3489534baf67224b8951b73d2c2a3"
 
 [[files]]
 file = "server-overrides/config/copycats-common.toml"
