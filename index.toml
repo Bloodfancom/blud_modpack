@@ -177,10 +177,6 @@ file = "client-overrides/config/NoChatReports/NCR-ServerPreferences.json"
 hash = "df32843b853e0a493ef3a9b1e39276818294353fbb0d833f7f61e77da0f5bca1"
 
 [[files]]
-file = "client-overrides/config/NoChatReports/README.md"
-hash = "c52b76ccad2bd1063a22c7f6bb9e7c5db6b00fb53a6fd605585972ee0e5fc01f"
-
-[[files]]
 file = "client-overrides/config/Obscuria/Data/aquamirae_cover.png"
 hash = "86bec2df159c61ba721a71c7c951450332e3581ce3c8268611c140558989d5b9"
 
@@ -2810,7 +2806,7 @@ hash = "d1c89a350dbd7eaf972a21aaa6464cd9c60c8d65800d43c3911027ab49fd2f04"
 
 [[files]]
 file = "client-overrides/config/cookingforblockheads-common.toml"
-hash = "03ad70acabf19040c81f7bcbf6edd86dfcff5a4a07bcfd788816c3f1d5a88efd"
+hash = "de7baf14bc3ca31238a18305b8f338655cb3489534baf67224b8951b73d2c2a3"
 
 [[files]]
 file = "client-overrides/config/copycats-client.toml"
@@ -16721,10 +16717,6 @@ file = "client-overrides/shaderpacks/ComplementaryReimagined_r5.8.1 + EuphoriaPa
 hash = "b2d2eddf2ca93d2eb8ebf91a3f2aea695b9e4ec047268f4442f01543565663bd"
 
 [[files]]
-file = "client-overrides/shaderpacks/ComplementaryReimagined_r5.8.1 + EuphoriaPatches_1.9.3/shaders/blockProperties/README.md"
-hash = "eda358cc7182806f89bd6badb6ae0d14395327506f760113bef8bf29862fa72b"
-
-[[files]]
 file = "client-overrides/shaderpacks/ComplementaryReimagined_r5.8.1 + EuphoriaPatches_1.9.3/shaders/blockProperties/instructions/readme.properties"
 hash = "05eb8c57980563265778a809634081b62d998931e4bc237ddea63862ece08a8d"
 
@@ -21339,11 +21331,6 @@ hash = "be0b8b82635455630981216cb1e26b16169e1abea06cba343a309a3b52341bc3"
 metafile = true
 
 [[files]]
-file = "mods/particular-reforged.pw.toml"
-hash = "3722f897bd3519b3bcf1bbb27eb26aa36ac9a581520056859d1ff1c931f3cbcc"
-metafile = true
-
-[[files]]
 file = "mods/passive-shield.pw.toml"
 hash = "9c34922c5c4e60380ba5300627b1c7d5749e55fff3d3b35492d63532ec4efba6"
 metafile = true
@@ -22575,10 +22562,6 @@ hash = "0f61ac30bfc78653a30d715f793e30a6a43d6715106706487efd0aea5d43a84c"
 [[files]]
 file = "server-overrides/config/NoChatReports/NCR-ServerPreferences.json"
 hash = "df32843b853e0a493ef3a9b1e39276818294353fbb0d833f7f61e77da0f5bca1"
-
-[[files]]
-file = "server-overrides/config/NoChatReports/README.md"
-hash = "c52b76ccad2bd1063a22c7f6bb9e7c5db6b00fb53a6fd605585972ee0e5fc01f"
 
 [[files]]
 file = "server-overrides/config/Obscuria/aquamirae-common.toml"
@@ -25190,7 +25173,7 @@ hash = "d1c89a350dbd7eaf972a21aaa6464cd9c60c8d65800d43c3911027ab49fd2f04"
 
 [[files]]
 file = "server-overrides/config/cookingforblockheads-common.toml"
-hash = "03ad70acabf19040c81f7bcbf6edd86dfcff5a4a07bcfd788816c3f1d5a88efd"
+hash = "de7baf14bc3ca31238a18305b8f338655cb3489534baf67224b8951b73d2c2a3"
 
 [[files]]
 file = "server-overrides/config/copycats-common.toml"
