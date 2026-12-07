@@ -19201,11 +19201,6 @@ hash = "067c72c78318b03c01b6d35aff74135ef1c969425e471efe777dce7a174c7005"
 metafile = true
 
 [[files]]
-file = "mods/ambientsounds.pw.toml"
-hash = "f7745e3d42495d7b086c492457bbf523df3ffcf49feeb87fd852cca7becfb418"
-metafile = true
-
-[[files]]
 file = "mods/amendments.pw.toml"
 hash = "bcc1a00d272a45143109d2808452a9d24bbc886fe199488fb4b7819a79454d17"
 metafile = true
