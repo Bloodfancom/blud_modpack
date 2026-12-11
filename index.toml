@@ -19106,6 +19106,10 @@ hash = "335d3e0f28b42381f929c9997dd188cd656178904833c2d1b01dfd3e098b0569"
 metafile = true
 
 [[files]]
+file = "config/connector.json"
+hash = "bcb8ba90245863eab7a4bc5cd210f9af43e5c5333c8b004e067ac9b1cad7ef29"
+
+[[files]]
 file = "mellow.pw.toml"
 hash = "6a03201bf7f18bb34466ff062c4f6bf0c7b4911b49ab643ec3608357be084cb8"
 metafile = true
