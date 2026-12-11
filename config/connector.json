@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "hiddenMods": [
+    "combatroll"
+  ],
+  "globalModAliases": {},
+  "enableMixinSafeguard": true
+}
