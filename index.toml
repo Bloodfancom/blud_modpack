@@ -20065,6 +20065,11 @@ hash = "88a4ed7c99efd358ee7b17f031340be1491c9ed0adb2c253c82a89da8eaf60ba"
 metafile = true
 
 [[files]]
+file = "mods/elevatormod.pw.toml"
+hash = "cad3f53fbaa482abc20e5f9cfc8113bf86c62ce892e58e7ddb7c704fa20f344f"
+metafile = true
+
+[[files]]
 file = "mods/elysium-api.pw.toml"
 hash = "2c0f573079d240b04d02a27f6c166a0cc683c8cb58fb4708c5c407e0b6c2a3f1"
 metafile = true
