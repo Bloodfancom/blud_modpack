@@ -19262,7 +19262,7 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "5e9edd1fd2395f14a0c8a4acbdbdd61e1047be1f0033deb3140d2ce0d093e9d8"
+hash = "4e81241ba2da06f425efc5e09fb6b38470125c1581c39e1310c5843a0b96ec76"
 metafile = true
 
 [[files]]
@@ -19497,12 +19497,17 @@ metafile = true
 
 [[files]]
 file = "mods/caelus.pw.toml"
-hash = "da069e723737ae49203f7572eb774be0fd21f5f083ce7a7ee1bed25916befca8"
+hash = "8a8ea0af79b88d9c192d208aa5be4bacd934e2b92d4721566e2e796eb9761e10"
 metafile = true
 
 [[files]]
 file = "mods/capejs.pw.toml"
 hash = "1799f9c54aa7040769ebf495781b82ac62127b693541e0eddebd6ca884b6e267"
+metafile = true
+
+[[files]]
+file = "mods/cardinal-components-api.pw.toml"
+hash = "0ed502ad7d53ca1936079cb7508b2e085909610ac51337fff2a3ce0fa6dcae28"
 metafile = true
 
 [[files]]
@@ -19627,7 +19632,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "96204145e12506e0625d8b9bfa05aad54e9a62fd511bae39f0d57fcb5e39f4cc"
+hash = "e3dd03e7fec88831974857e2cdded54dd5c5bdcaa3f6d6248c2800e82db4dd41"
 metafile = true
 
 [[files]]
@@ -19738,6 +19743,16 @@ metafile = true
 [[files]]
 file = "mods/connectivity.pw.toml"
 hash = "78459b7609cbf110e640bdb5712d11f72e19830297ecaec5274a660f55e7b06e"
+metafile = true
+
+[[files]]
+file = "mods/connector-extras.pw.toml"
+hash = "d8480ee1f6ae58fa389e502108bcde4936ca326d6dc2f1608b9af9ac141cb35a"
+metafile = true
+
+[[files]]
+file = "mods/connector.pw.toml"
+hash = "28ec0fe825391261f68b2de4f7719f29dbc7b8c5a02876e6acfde975375cf3f4"
 metafile = true
 
 [[files]]
@@ -20126,6 +20141,11 @@ hash = "6d3c58057363cb442f863a7a0cf2d05f1fa0a2a904a550d4a442939ff7e202c3"
 metafile = true
 
 [[files]]
+file = "mods/ephemera.pw.toml"
+hash = "bd58cf551097886c562b9eb28ca2b26ecdc4ceafd212663834d8720da5a91f33"
+metafile = true
+
+[[files]]
 file = "mods/epherolib.pw.toml"
 hash = "fadaae47087ff0af2442bed6c9978eaa14f2926990738d81b5ce382d4c4a86fa"
 metafile = true
@@ -20173,6 +20193,11 @@ metafile = true
 [[files]]
 file = "mods/extraquests.pw.toml"
 hash = "cb39ad5e9b412088011e0fff1c0b3698745bafcebecf18ac2415da79161dcbf2"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
@@ -20278,6 +20303,11 @@ metafile = true
 [[files]]
 file = "mods/forgeendertech.pw.toml"
 hash = "628b59d31760869883fc30bcad9708d48301bf1766e66f2ec67299017a65e478"
+metafile = true
+
+[[files]]
+file = "mods/forgified-fabric-api.pw.toml"
+hash = "834dfc3eac7e8cbfe203578f1120ba298711f0426133950ce8972f5afc025a4d"
 metafile = true
 
 [[files]]
@@ -20446,13 +20476,63 @@ hash = "65bf202666e8a28430cab4132e638d14e4f2e72ba8d3b0b7253d237a80757e77"
 metafile = true
 
 [[files]]
+file = "mods/hex-casting.pw.toml"
+hash = "d9c706f5ea76a5e0e1847b5b3e065f0c99b28f2af0fd0ed291f988874ee45190"
+metafile = true
+
+[[files]]
+file = "mods/hex-spell-wheel.pw.toml"
+hash = "02aac4583303028ec7867503e26f624986c75b4405e0c84af3d6ec2cb350658e"
+metafile = true
+
+[[files]]
 file = "mods/hexal.pw.toml"
 hash = "05f0aaf63c00487b7e7744c940dc5e4aacdf5843fe6368c3ac22ab07b52f3124"
 metafile = true
 
 [[files]]
-file = "mods/hexcasting.pw.toml"
-hash = "ded41a5d1d88d386654ea5d55452ecf1aa95c136842894930009f6e2b67d5181"
+file = "mods/hexautomata.pw.toml"
+hash = "4c65b0f8e7500393313373684f5f0b6975ee1b7d0741aa9a8cb01709e32e0c01"
+metafile = true
+
+[[files]]
+file = "mods/hexcassettes.pw.toml"
+hash = "39e27b12d6b188df2b249bf84ed8427c62a7d9c9802ab0469304d554f89f43be"
+metafile = true
+
+[[files]]
+file = "mods/hexconnect.pw.toml"
+hash = "86c037a151dbe47bf8c37048778d1f34b53239c0d5b48652e117a95ab6d16a50"
+metafile = true
+
+[[files]]
+file = "mods/hexdebug.pw.toml"
+hash = "10aa16cc6e02282d4df04817f0afa2cad666bae9603a25d18491a31a73b5f1b2"
+metafile = true
+
+[[files]]
+file = "mods/hexical.pw.toml"
+hash = "353bc9603d4bfa25ce7e2e15a1a8cf34f6ab18695cdafd8c4e0d351e841ac157"
+metafile = true
+
+[[files]]
+file = "mods/hexparse.pw.toml"
+hash = "d0d853c311420c24f1b0edb945e3815a4d4474a2532f4ab7b4aa9613b9a46416"
+metafile = true
+
+[[files]]
+file = "mods/hexssence.pw.toml"
+hash = "2778868483da8fe2460e315fec0561422dd835ebcf77695ade36640e4a4a6f7c"
+metafile = true
+
+[[files]]
+file = "mods/hextweaks.pw.toml"
+hash = "3920e14488c4d2c89fbb32354cba5eb0feb457ef38815af9f2c22acef4f143bd"
+metafile = true
+
+[[files]]
+file = "mods/hierophantics.pw.toml"
+hash = "4c43fec9148103549ef660704f818148285429b984bceab3d9c0d93b801201d6"
 metafile = true
 
 [[files]]
@@ -20562,7 +20642,7 @@ metafile = true
 
 [[files]]
 file = "mods/inline.pw.toml"
-hash = "a50800ca332e855c902ecf49a78515dd31c86b5da71a1c25ce4cfdad9b96565f"
+hash = "b449e490600e89d6ce55b7e85f57073d799298f2b2501b2918745c4652b5b842"
 metafile = true
 
 [[files]]
@@ -20613,6 +20693,11 @@ metafile = true
 [[files]]
 file = "mods/interiors.pw.toml"
 hash = "588e222f5cf824fb8317bd3800752c8a4a86f3c707f70b35420f8c9a9599fe43"
+metafile = true
+
+[[files]]
+file = "mods/ioticblocks.pw.toml"
+hash = "ca296d00df4026173538d1507b86e089a1f2ab0cc555b90b3fb0cec794bb12d3"
 metafile = true
 
 [[files]]
@@ -20772,7 +20857,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
-hash = "40026875ee9b7d25a4ece48faa2b70a338100e87a689d5a8d4ba1ee608b878f6"
+hash = "4ddbcb4b40cfb767f4b57e031c9e7c2aabd99b3ee172e9639f79367428f1fd0c"
 metafile = true
 
 [[files]]
@@ -21332,12 +21417,12 @@ metafile = true
 
 [[files]]
 file = "mods/patchouli.pw.toml"
-hash = "3a7eaa64434e7449e5fe6bd089bc784499432dae7d6ca07174b55b10a3b32ec8"
+hash = "2242b76f7c4ee6d7f396a2d1380bee615d78408d00bff5cca38e4df777b18dc5"
 metafile = true
 
 [[files]]
 file = "mods/paucal.pw.toml"
-hash = "d545e2d90446465d26dfef1c6777edde1fa9d2b873674834dd761342a40088bf"
+hash = "3a4c0fe9052e2c63f96a08066fb18ba08f501e06e8ffd6e2c9240e86eab21304"
 metafile = true
 
 [[files]]
