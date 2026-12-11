@@ -1,0 +1,13 @@
+name = "HexAutomata"
+filename = "HexAutomata-forge-1.20.1-0.3.5.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7IlfT3Vo/versions/wjOS5tYC/HexAutomata-forge-1.20.1-0.3.5.3.jar"
+hash-format = "sha512"
+hash = "43b202a89a141c96137a7d77e185be8c16e54b9ba0c06e3d6cfebc82e272fec96c46ac0b2c6c931fc4b3040226d920accb4d3ce46fdbf4051b6075b4a6d6fa98"
+
+[update]
+[update.modrinth]
+mod-id = "7IlfT3Vo"
+version = "wjOS5tYC"

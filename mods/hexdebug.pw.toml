@@ -1,0 +1,13 @@
+name = "HexDebug"
+filename = "hexdebug-forge-0.9.1+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/A2pscGC5/versions/IGJWRG2Y/hexdebug-forge-0.9.1%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "4f576151bd5789f79ce27d38472497b8f075fc2770b81abd53b9c8bd0b2483bbce556d97c599f329ec219bd9fb5e7f8005b53183ac5139fad723940652df28d5"
+
+[update]
+[update.modrinth]
+mod-id = "A2pscGC5"
+version = "IGJWRG2Y"

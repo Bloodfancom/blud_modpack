@@ -1,0 +1,13 @@
+name = "Hierophantics"
+filename = "hierophantics-forge-1.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ybwf7iLN/versions/kGkdH0MJ/hierophantics-forge-1.4.1.jar"
+hash-format = "sha512"
+hash = "f9321152ea6dc3a755aa068b3caf28e3cc8ea1f1791657419c0a25519143972b07f9eec1219c52b654c085e5f793bf0435342c78dc73953d6efe0074b26c6c2b"
+
+[update]
+[update.modrinth]
+mod-id = "ybwf7iLN"
+version = "kGkdH0MJ"
